@@ -1,0 +1,37 @@
+{"level":"info","message":"Adapter registered: adzuna (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T08:47:37.639Z"}
+{"level":"info","message":"Adapter registered: remotive (enabled: true)","service":"tpo-executor","timestamp":"2026-05-08T08:47:37.650Z"}
+{"level":"info","message":"Adapter registered: jsearch (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T08:47:37.650Z"}
+{"level":"info","message":"Adapter registered: serpapi (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T08:47:37.651Z"}
+{"level":"info","message":"Adapter registered: adzuna (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T08:48:40.599Z"}
+{"level":"info","message":"Adapter registered: remotive (enabled: true)","service":"tpo-executor","timestamp":"2026-05-08T08:48:40.614Z"}
+{"level":"info","message":"Adapter registered: jsearch (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T08:48:40.615Z"}
+{"level":"info","message":"Adapter registered: serpapi (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T08:48:40.616Z"}
+{"level":"info","message":"Adapter registered: adzuna (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T12:20:52.206Z"}
+{"level":"info","message":"Adapter registered: remotive (enabled: true)","service":"tpo-executor","timestamp":"2026-05-08T12:20:52.210Z"}
+{"level":"info","message":"Adapter registered: jsearch (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T12:20:52.210Z"}
+{"level":"info","message":"Adapter registered: serpapi (enabled: true)","service":"tpo-executor","timestamp":"2026-05-08T12:20:52.211Z"}
+{"level":"info","message":"MongoDB connected successfully","service":"tpo-executor","timestamp":"2026-05-08T12:20:52.592Z"}
+{"level":"info","message":"Adapter registered: adzuna (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T12:21:32.206Z"}
+{"level":"info","message":"Adapter registered: remotive (enabled: true)","service":"tpo-executor","timestamp":"2026-05-08T12:21:32.209Z"}
+{"level":"info","message":"Adapter registered: jsearch (enabled: false)","service":"tpo-executor","timestamp":"2026-05-08T12:21:32.209Z"}
+{"level":"info","message":"Adapter registered: serpapi (enabled: true)","service":"tpo-executor","timestamp":"2026-05-08T12:21:32.210Z"}
+{"level":"info","message":"MongoDB connected successfully","service":"tpo-executor","timestamp":"2026-05-08T12:21:32.568Z"}
+{"level":"info","message":"Adapter registered: adzuna (enabled: false)","service":"tpo-executor","timestamp":"2026-05-22T04:30:08.186Z"}
+{"level":"info","message":"Adapter registered: remotive (enabled: true)","service":"tpo-executor","timestamp":"2026-05-22T04:30:08.192Z"}
+{"level":"info","message":"Adapter registered: jsearch (enabled: false)","service":"tpo-executor","timestamp":"2026-05-22T04:30:08.193Z"}
+{"level":"info","message":"Adapter registered: serpapi (enabled: true)","service":"tpo-executor","timestamp":"2026-05-22T04:30:08.193Z"}
+{"level":"info","message":"Adapter registered: adzuna (enabled: false)","service":"tpo-executor","timestamp":"2026-05-22T04:31:09.369Z"}
+{"level":"info","message":"Adapter registered: remotive (enabled: true)","service":"tpo-executor","timestamp":"2026-05-22T04:31:09.374Z"}
+{"level":"info","message":"Adapter registered: jsearch (enabled: false)","service":"tpo-executor","timestamp":"2026-05-22T04:31:09.375Z"}
+{"level":"info","message":"Adapter registered: serpapi (enabled: true)","service":"tpo-executor","timestamp":"2026-05-22T04:31:09.375Z"}
+{"level":"info","message":"MongoDB connected successfully","service":"tpo-executor","timestamp":"2026-05-22T04:31:09.795Z"}
+{"level":"info","message":"Cron scheduler initialized (daily 10:00 AM IST, cleanup 2:00 AM IST)","service":"tpo-executor","timestamp":"2026-05-22T04:31:09.837Z"}
+{"level":"info","message":"Server running on port 5001 in development mode","service":"tpo-executor","timestamp":"2026-05-22T04:31:09.839Z"}
+{"level":"error","message":"Invalid email or password","method":"POST","path":"/api/auth/login","service":"tpo-executor","stack":"Error: Invalid email or password\n    at Object.login (/Users/narrsinhk/Documents/TPO_Executor/server/src/services/auth.service.js:28:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async login (/Users/narrsinhk/Documents/TPO_Executor/server/src/controllers/auth.controller.js:6:20)","statusCode":401,"timestamp":"2026-05-22T04:31:50.154Z"}
+{"level":"error","message":"Invalid email or password","method":"POST","path":"/api/auth/login","service":"tpo-executor","stack":"Error: Invalid email or password\n    at Object.login (/Users/narrsinhk/Documents/TPO_Executor/server/src/services/auth.service.js:28:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async login (/Users/narrsinhk/Documents/TPO_Executor/server/src/controllers/auth.controller.js:6:20)","statusCode":401,"timestamp":"2026-05-22T04:34:26.184Z"}
+{"level":"error","message":"Invalid email or password","method":"POST","path":"/api/auth/login","service":"tpo-executor","stack":"Error: Invalid email or password\n    at Object.login (/Users/narrsinhk/Documents/TPO_Executor/server/src/services/auth.service.js:28:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async login (/Users/narrsinhk/Documents/TPO_Executor/server/src/controllers/auth.controller.js:6:20)","statusCode":401,"timestamp":"2026-05-22T04:35:04.839Z"}
+{"level":"info","message":"Adapter registered: adzuna (enabled: false)","service":"tpo-executor","timestamp":"2026-05-22T04:58:20.562Z"}
+{"level":"info","message":"Adapter registered: remotive (enabled: true)","service":"tpo-executor","timestamp":"2026-05-22T04:58:20.567Z"}
+{"level":"info","message":"Adapter registered: jsearch (enabled: false)","service":"tpo-executor","timestamp":"2026-05-22T04:58:20.568Z"}
+{"level":"info","message":"Adapter registered: serpapi (enabled: false)","service":"tpo-executor","timestamp":"2026-05-22T04:58:20.568Z"}
+{"error":"connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017","level":"error","message":"MongoDB connection failed","service":"tpo-executor","timestamp":"2026-05-22T04:58:50.625Z"}
